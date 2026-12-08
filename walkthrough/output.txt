@@ -1,0 +1,77 @@
+=== python walkthrough/lesson.py ===
+Mean: 4.0 Variance: 2.6666666666666665
+Dot: 23
+Correlation: 1.0
+0 2.4 5.76
+1 1.92 3.686
+2 1.536 2.359
+3 1.229 1.51
+4 0.983 0.966
+
+=== python walkthrough/statistics_workshop.py ===
+Mean: 3.0
+Median: 3.0
+Population variance: 2.0
+Sample variance: 2.5
+Covariance: 23.200000000000003
+Correlation: 0.996157810530453
+Outlier mean: 7.0
+Outlier median: 3.0
+
+=== python walkthrough/learn_one_weight.py ===
+0 0.0 18.6667
+1 0.9333 5.3096
+2 1.4311 1.5103
+3 1.6966 0.4296
+4 1.8382 0.1222
+5 1.9137 0.0348
+6 1.954 0.0099
+7 1.9755 0.0028
+8 1.9869 0.0008
+9 1.993 0.0002
+10 1.9963 0.0001
+11 1.998 0.0
+Learned weight: 1.9989
+
+=== python walkthrough/guided_practice.py ===
+--- Guided Practice 2.1: Compute a weighted score ---
+x=[2.0, 5.0, 1.0], w=[3.0, 0.5, -2.0], b=4.0 -> weighted score = 10.5
+Changed third feature to 3 -> weighted score = 6.5
+
+--- Guided Practice 2.2: Check a matrix product ---
+AB =
+[[ 8 11]
+ [ 6 15]]
+BA =
+[[ 4 11]
+ [ 2 19]]
+
+--- Guided Practice 2.3: Conditional probability from a table ---
+P(mobile and failed) = 0.1
+P(failed | mobile) = 0.4
+With 12 more successful mobile requests (mobile=32): P(failed | mobile) = 0.25
+
+--- Guided Practice 2.4: Sampling and inference ---
+Noon sample [100.0, 110.0, 120.0, 130.0, 140.0] ms -> mean = 120.0 ms
+Added peak-hour 300 ms -> new mean = 150.0 ms
+
+--- Guided Practice 2.5: Measure spread by hand ---
+Values [3.0, 3.0, 9.0, 9.0]: mean = 6.0, population variance = 9.0, sample variance = 12.0, population SD = 3.0
+Add constant 10 -> values [13.0, 13.0, 19.0, 19.0]: mean = 16.0, population variance = 9.0
+
+--- Guided Practice 2.6: Recognize nonlinear association ---
+x=[-2.0, -1.0, 0.0, 1.0, 2.0], y=x^2=[4.0, 1.0, 0.0, 1.0, 4.0] -> Pearson r = 0.0
+Replace y with 3x=[-6.0, -3.0, 0.0, 3.0, 6.0] -> Pearson r = 1.0
+
+--- Guided Practice 2.7: Approximate a derivative ---
+At w=2.0: exact derivative 3w^2 = 12.0, finite diff (h=0.01) = 12.0601, finite diff (h=0.1) = 12.6100
+
+--- Guided Practice 2.8: Track loss across updates ---
+Start w=8.0, rate=0.25:
+  update 1: w = 4.0, loss = 16.0
+  update 2: w = 2.0, loss = 4.0
+  update 3: w = 1.0, loss = 1.0
+Start w=8.0, rate=1.0:
+  update 1: w = -8.0, loss = 64.0
+  update 2: w = 8.0, loss = 64.0
+  update 3: w = -8.0, loss = 64.0

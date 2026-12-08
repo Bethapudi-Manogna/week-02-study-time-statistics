@@ -1,0 +1,41 @@
+=== Week 02: Study-Time Statistics & Gradient Descent ===
+Study hours (n=8): [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks  (n=8):  [42.0, 48.0, 55.0, 62.0, 68.0, 74.0, 81.0, 88.0]
+
+--- 1. Study-Hour Descriptive Statistics ---
+Mean:                         2.8125
+Median:                       2.7500
+Population variance (ddof=0): 1.5586
+Sample variance (ddof=1):     1.7812
+Population std dev (ddof=0):  1.2484
+Sample std dev (ddof=1):      1.3346
+
+--- 2. Dot Product, Covariance & Pearson Correlation ---
+Small vector a: [2.0, 3.0, 4.0], vector b: [5.0, 1.0, 2.0]
+Dot product (a . b):            21.0000
+Sample covariance (ddof=1):     21.3036
+Population covariance (ddof=0): 18.6406
+Pearson correlation (r):        0.994997
+Important note: Correlation does NOT prove causation.
+
+--- 3. Linear-Regression Gradient Descent Comparison ---
+Setup: standardized study_hours, initial_w=0.0, initial_b=0.0, iterations=200
+lr=0.01 -> initial MSE: 4417.7500 | final MSE: 3.669686 | unscaled line: y = 11.7495x + 30.5656
+lr=0.1  -> initial MSE: 4417.7500 | final MSE: 2.247494 | unscaled line: y = 11.9599x + 31.1128
+Comparison: lr=0.1 achieves a lower final MSE (2.247494) than lr=0.01 (3.669686) after 200 iterations (difference = 1.422192).
+Saved loss comparison plot to: outputs/loss_comparison.png
+
+--- 4. Outlier Example (5.0 -> 25.0) ---
+Original study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Outlier study hours:  [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 25.0]
+Mean:                2.8125 -> 5.3125
+Median:              2.7500 -> 2.7500
+Population variance: 1.5586 -> 56.2461
+Observation: The median stays unchanged, while the mean increases sharply and the population variance grows dramatically due to the squared outlier term.
+
+--- 5. Constant Vector Edge Case ---
+Constant vector: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+Population variance (ddof=0): 0.0000
+Population std dev (ddof=0):  0.0000
+Zero standard deviation detected: all values equal the mean (5.0), so there is zero spread and standardization would divide by zero.
+[Warning - constant_vec vs quiz_marks] Standard deviation is zero (std_x=0.0000, std_y=15.0062). Pearson correlation is undefined because division by zero occurs when a vector is constant.
